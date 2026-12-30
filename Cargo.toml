@@ -5,6 +5,7 @@ edition = "2024"
 description = "Analisis, bersih-bersih, dan cek kesehatan disk Windows yang cepat dan enteng"
 repository = "https://github.com/LabibFauzi/diskmap"
 readme = "README.md"
+license = "MIT"
 
 [dependencies]
 blake3 = { version = "1.8.9", features = ["pure"] }

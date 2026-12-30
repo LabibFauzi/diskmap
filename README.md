@@ -55,3 +55,7 @@ Jendelanya memakai Edge, atau browser bawaan bila Edge tidak ada. Servernya hany
 ## Cara kerja
 
 `src/scan.rs` membaca tiap folder lewat satu handle (`FileFullDirectoryInfo`), sehingga ukuran di disk didapat tanpa membuka file. Kerja dibagi ke beberapa thread, lalu hasilnya disusun dalam satu array rata.
+
+## Lisensi
+
+[MIT](LICENSE)
