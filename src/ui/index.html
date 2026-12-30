@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#000000">
+<title>Diskmap</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='%238fd6e1' d='M0 0h9v16H0z'/%3E%3Cpath fill='%233f727c' d='M10 0h6v9h-6z'/%3E%3Cpath fill='%23264a52' d='M10 10h6v6h-6z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header>
+  <strong class="brand">Diskmap</strong>
+  <div id="drives" class="drives"></div>
+  <button id="rescan" class="quiet" hidden>Pindai ulang</button>
+</header>
+<nav id="tabs" aria-label="Bagian" hidden>
+  <button data-tab="map">Ringkasan</button>
+  <button data-tab="files">Semua file</button>
+  <button data-tab="apps">Aplikasi</button>
+  <button data-tab="tips">Bersihkan</button>
+</nav>
+<main id="main" tabindex="-1"></main>
+<div id="bar" class="bar" hidden></div>
+<div id="toast" class="toast" role="status" hidden></div>
+<div id="tip" class="tooltip" hidden></div>
+<dialog id="ask"></dialog>
+<noscript>Dashboard ini butuh JavaScript.</noscript>
+<script src="app.js"></script>
+</body>
+</html>
